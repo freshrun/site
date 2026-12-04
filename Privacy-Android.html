@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshRun for Android Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      margin: 40px auto;
+      max-width: 840px;
+      color: #222;
+      padding: 0 20px;
+      background-color: #fff;
+    }
+    h1, h2, h3 {
+      color: #111;
+      line-height: 1.3;
+    }
+    h1 {
+      font-size: 1.9em;
+      margin-bottom: 0.3em;
+    }
+    h2 {
+      margin-top: 1.8em;
+      font-size: 1.25em;
+    }
+    h3 {
+      margin-top: 1.4em;
+      font-size: 1.05em;
+    }
+    p {
+      margin: 0.7em 0;
+    }
+    ul {
+      margin: 0.6em 0 0.8em 1.4em;
+      padding: 0;
+    }
+    li {
+      margin: 0.4em 0;
+    }
+    a {
+      color: #1a9b4b;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .note {
+      background: #f2f8f4;
+      border-left: 4px solid #1a9b4b;
+      padding: 0.8em 1em;
+      margin: 1em 0;
+    }
+    .summary {
+      background: #f7f7f5;
+      border-radius: 12px;
+      padding: 1em 1.4em;
+      margin: 1.4em 0;
+    }
+    .summary h2 {
+      margin-top: 0.2em;
+    }
+    hr {
+      margin: 2em 0;
+      border: none;
+      border-top: 1px solid #ddd;
+    }
+    footer {
+      margin-top: 3em;
+      font-size: 0.9em;
+      color: #666;
+      text-align: center;
+    }
+    em {
+      color: #555;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background-color: #121613; color: #e6e9e7; }
+      h1, h2, h3 { color: #f2f4f3; }
+      em, footer { color: #9aa59e; }
+      a { color: #3bc47a; }
+      .note { background: #173a26; }
+      .summary { background: #1c211e; }
+      hr { border-top-color: #2a302d; }
+    }
+  </style>
+</head>
+<body>
+  <h1>FreshRun for Android Privacy Policy</h1>
+  <p><em>Last updated: 4 December 2026</em></p>
+
+  <p>FreshRun helps you discover and navigate fresh running routes while respecting your privacy. This policy covers <strong>FreshRun for Android</strong>, available on Google Play. It explains what information is processed when you use the app, how it is used, and which third-party services are involved. FreshRun for iPhone has its <a href="Privacy.html">own privacy policy</a>.</p>
+
+  <div class="summary">
+    <h2>In short</h2>
+    <ul>
+      <li>FreshRun for Android has no account, no sign-in and no survey. It never asks for your name, email address or phone number.</li>
+      <li>Your saved routes, runs and settings are stored only on your phone. They are not backed up to Google or anywhere else.</li>
+      <li>FreshRun's routing server receives only the points needed to build your route. During a run, your position is sent to it only if you go off your route and FreshRun plans a way back for you.</li>
+      <li>No advertising, no analytics or tracking SDKs, no crash reporting, and no AI is used to process your data.</li>
+      <li>FreshRun does not sell or share your personal data.</li>
+    </ul>
+  </div>
+
+  <h2>1. Overview</h2>
+  <p>FreshRun is built to use as little personal data as possible.</p>
+  <ul>
+    <li>FreshRun does not use third-party advertising, analytics, crash-reporting or tracking SDKs, and does not track you across other companies' apps or websites.</li>
+    <li>FreshRun does not use artificial intelligence or machine learning services to process your data. Routes are calculated by a routing engine, and personalisation is worked out on your phone.</li>
+    <li>FreshRun does not access Health Connect, your contacts, your photos, your camera or your microphone.</li>
+  </ul>
+
+  <h2>2. Information We Process</h2>
+
+  <h3>Location Data</h3>
+  <p>FreshRun uses your phone's location to generate nearby running routes and to guide you during a run. It asks for location only while you are using the app, and never asks for "Allow all the time" (background) location.</p>
+  <ul>
+    <li><strong>Route generation.</strong> When you generate a route, the start point (your current location or a place you choose), any end point, and points around it that FreshRun picks to shape the loop are sent to FreshRun's routing server to calculate the route. If you start from your current location, this is your precise location at that moment.</li>
+    <li><strong>Live run.</strong> During a run, FreshRun uses your precise location and direction on your phone to measure your run, speak turn-by-turn directions and splits, and pause the timer when you stop. A notification stays on screen while the run is going, so the directions keep working with your screen locked. It ends when you end the run.</li>
+    <li><strong>Rerouting.</strong> If <em>Reroute When Off Route</em> is on (it is by default, and you can turn it off in Settings) and you leave your route, FreshRun sends your position at that moment, the direction you're heading, and the rest of your route's points and finish to FreshRun's routing server, to plan a way back that keeps your planned distance. Apart from this, your live position is not sent to FreshRun's servers.</li>
+    <li><strong>Your run's track.</strong> The GPS track of a run is used only to measure it while it happens and to draw it on the finish summary. It is never saved. A saved run records its name, date, time, distance, time spent stopped, which saved route it was run on, and whether it was an Explore route.</li>
+  </ul>
+  <p>Android gets your position from Google Play services' location service on your phone. How Google handles location data for your phone is set in your phone's own location settings and covered by Google's privacy policy. FreshRun does not use your location for advertising or profiling.</p>
+
+  <h3>Routing Requests</h3>
+  <p>FreshRun uses its own routing server, running OpenRouteService with OpenStreetMap map data, to generate routes, heights and turn-by-turn directions.</p>
+  <p>A routing request contains the coordinates described above, the route type and distance you chose, and your route options (for example roads or trails). It contains no name, email address, account or device identifier; it says only that it comes from FreshRun for Android and which version. Routing requests are used only to return your route and are not used for advertising or profiling.</p>
+  <p>Like most web servers, FreshRun's server may keep short-lived technical logs (such as IP address, time and the request made) to keep the service secure and working. These logs are not used to identify you or build a profile, and are deleted regularly.</p>
+  <p>The app also checks whether the routing server is online. These checks contain no personal data, identifiers or location.</p>
+
+  <h3>Daily Route Limit</h3>
+  <p>Everyone can generate one new route a day. To apply this, FreshRun keeps the times of today's route generations on your phone. They are not sent anywhere.</p>
+
+  <h3>Route Personalisation, Explore and Your Progress</h3>
+  <p>You can rate saved routes with a thumbs up or thumbs down. FreshRun then favours new loops that resemble routes you liked, steers away from routes like those you disliked, and, in Explore or with Prefer New Streets on, leans towards streets you haven't run yet. Your weekly goal, streak, personal records, new streets and Explore progress map are worked out on your phone from your saved routes and runs. None of this is sent to FreshRun's routing server, and it is not included when you share a route.</p>
+
+  <h3>Maps and Address Search</h3>
+  <ul>
+    <li><strong>Maps</strong> are shown with Google Maps. To draw the map, Google receives requests for the area you are looking at, along with your phone's IP address, and may collect information about how the map is used, under Google's privacy policy.</li>
+    <li><strong>Address search.</strong> When you type an address, FreshRun uses Android's built-in address search, which on most phones is provided by Google. The text you type is sent to that provider to find matching places.</li>
+    <li><strong>Your current address.</strong> When you tap <em>Use Current Location</em> or choose a point on the map, its coordinates are sent to the same provider to look up the nearest address to show you.</li>
+  </ul>
+  <p>These requests go to Google (or your phone's provider), not to FreshRun's servers.</p>
+
+  <h3>Voice Guidance and Notifications</h3>
+  <p>Spoken directions and splits are produced by your phone's text-to-speech engine, which you choose in Android's settings. It is handled by that engine's maker under its own privacy policy.</p>
+  <p>During a run, FreshRun shows an ongoing notification so voice guidance keeps working with the screen locked. If you turn on the optional weekly reminder, FreshRun schedules a notification on your phone for the day, time and distance you choose. Nothing about either is sent anywhere. Tapping the reminder opens FreshRun and starts a new route from where you are, in the same way as generating a route yourself.</p>
+
+  <h3>Shared Route Links</h3>
+  <p>You can share a saved route as a link. The link contains the route itself, including its exact start and finish locations. Nothing is uploaded to a FreshRun server to create it. Because anyone with the link can see the route, FreshRun shows a warning before you share it. Links are created only when you choose to share, using Android's share menu, and the app or service you share through handles it under its own privacy policy.</p>
+  <p>When you open a route link someone has shared with you, the route is added to your phone.</p>
+
+  <h3>GPX Import and Export</h3>
+  <p>You can export a route as a GPX file. The file is made on your phone from the saved route and contains its coordinates, name and, where available, heights, plus a credit to OpenStreetMap. You choose where to save or send it using Android's share menu. FreshRun deletes its own temporary copy of the file afterwards.</p>
+  <p>You can also import a GPX route, for example one exported from another running or mapping app, either from <em>Import GPX Route</em> or by opening a .gpx file with FreshRun. FreshRun reads it on your phone and keeps only the route's line, name and heights, saving it like any other route. The file is not sent to FreshRun or anyone else, and other details it may contain, such as times, heart rate or device information, are ignored.</p>
+
+  <h3>Connectivity and Security Data</h3>
+  <p>Traffic to FreshRun's server is delivered through Cloudflare. When the app contacts FreshRun's server, Cloudflare processes technical information such as your IP address and request details for security, abuse prevention and service delivery. FreshRun's server is hosted by IONOS.</p>
+
+  <h3>No Feedback Survey on Android</h3>
+  <p>FreshRun for iPhone has had an optional feedback survey and prize draw. These are not part of FreshRun for Android, which does not collect survey answers or email addresses.</p>
+
+  <h2>3. Data Storage and Deletion</h2>
+  <ul>
+    <li><strong>On your phone:</strong> saved routes, runs, ratings, your weekly goal, reminder settings, disclaimer acceptance, today's route-generation times, appearance and other preferences. They are kept in FreshRun's private app storage.</li>
+    <li><strong>Not backed up:</strong> FreshRun turns off Android's app backup, so this data is not included in Google backups or copied when you move to a new phone.</li>
+    <li><strong>On FreshRun's servers:</strong> FreshRun does not store your routes, runs or any account data on its servers. Only the short-lived technical logs described above are kept.</li>
+  </ul>
+  <p><strong>Clear All Data</strong> in Settings deletes all FreshRun data on your phone. Uninstalling FreshRun also deletes all of its data from your phone. Because FreshRun keeps nothing about you elsewhere, there is nothing more to delete.</p>
+
+  <h2>4. How We Use Information</h2>
+  <p>FreshRun uses information only to run the app's features:</p>
+  <ul>
+    <li>generating running routes and rerouting you during a run;</li>
+    <li>live navigation, spoken directions and splits, and the run notification;</li>
+    <li>showing maps and finding addresses;</li>
+    <li>applying the daily route limit; and</li>
+    <li>keeping the routing service reliable and secure.</li>
+  </ul>
+  <p>FreshRun does not sell, rent or share your personal data for advertising.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <ul>
+    <li><strong>Google</strong> (Google Maps, Google Play services location, Android's address search on most phones, and Google Play): map display, your position on the phone, address search and lookup, and app downloads and updates.</li>
+    <li><strong>OpenRouteService (HeiGIT) and OpenStreetMap:</strong> the routing software and map data used on FreshRun's own routing server.</li>
+    <li><strong>Cloudflare:</strong> network security, performance and delivery of requests to FreshRun's server.</li>
+    <li><strong>IONOS:</strong> hosting for FreshRun's routing server.</li>
+  </ul>
+  <p>Their privacy policies:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://heigit.org/privacy-policy/">HeiGIT / OpenRouteService Privacy Policy</a></li>
+    <li><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a></li>
+    <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></li>
+    <li><a href="https://www.ionos.co.uk/terms-gtc/privacy-policy/">IONOS Privacy Policy</a></li>
+  </ul>
+
+  <h2>6. Your Choices</h2>
+  <ul>
+    <li>Change or remove FreshRun's location permission at any time in Android Settings &gt; Apps &gt; FreshRun &gt; Permissions. Features that need your location, such as live navigation, won't work without it. You can also give FreshRun only your approximate location, though routes and directions will be less accurate.</li>
+    <li>Turn FreshRun's notifications on or off in Android Settings. Without them, voice guidance may stop when your screen locks.</li>
+    <li>Turn <em>Reroute When Off Route</em> off in Settings if you'd rather your position is never sent during a run.</li>
+    <li>Turn the weekly reminder on or off in the app.</li>
+    <li>Use <strong>Clear All Data</strong>, or uninstall FreshRun, to delete everything it holds on your phone.</li>
+  </ul>
+
+  <h2>7. Your Rights (UK and EEA)</h2>
+  <p>If you are in the UK or the European Economic Area, data protection law gives you rights to access, correct and delete your personal data, to restrict or object to how it is used, and to data portability. FreshRun processes location and routing data to provide the routes and navigation you ask for, and short-lived technical logs for our legitimate interest in keeping the service secure and working. Some of our service providers may process data outside the UK and EEA, under their own safeguards.</p>
+  <p>Almost all your FreshRun data is on your phone, where you can see and delete it yourself. For anything else, email us. You also have the right to complain to your data protection authority (in the UK, the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>; in Ireland, the Data Protection Commission at <a href="https://www.dataprotection.ie">dataprotection.ie</a>).</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>FreshRun is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this policy to reflect changes to the app, the law or our service providers. When we do, we will update the "Last updated" date above, and significant changes will be mentioned in the app's release notes on Google Play.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this policy or your data:</p>
+  <p><strong><a href="mailto:freshrunapp@gmail.com">freshrunapp@gmail.com</a></strong></p>
+
+  <hr />
+  <footer>© 2026 FreshRun</footer>
+</body>
+</html>
