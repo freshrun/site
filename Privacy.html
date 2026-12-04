@@ -89,7 +89,7 @@
 </head>
 <body>
   <h1>FreshRun Privacy Policy</h1>
-  <p><em>Last updated: 2 December 2026</em></p>
+  <p><em>Last updated: 4 December 2026</em></p>
 
   <p>FreshRun helps you discover and navigate fresh running routes while respecting your privacy. This policy explains what information is processed when you use the app, how it is used, and which third-party services are involved.</p>
 
@@ -98,7 +98,7 @@
     <ul>
       <li>FreshRun has no FreshRun account and does not ask for your name. It only asks for an email address if you choose to enter the optional feedback prize draw, and for your name and county only if you win.</li>
       <li>Your saved routes, runs and settings are stored on your device, and only copied to your own private iCloud if you choose to sign in with iCloud.</li>
-      <li>FreshRun's routing server receives only the points needed to build your route. Your live position during a run is never sent to it.</li>
+      <li>FreshRun's routing server receives only the points needed to build your route. During a run, your position is sent to it only if you go off your route and FreshRun plans a way back for you.</li>
       <li>No advertising, no analytics or tracking SDKs, and no AI is used to process your data.</li>
       <li>FreshRun does not sell or share your personal data.</li>
     </ul>
@@ -118,7 +118,8 @@
   <p>FreshRun uses your device's location to generate nearby running routes and to provide live navigation during a run.</p>
   <ul>
     <li><strong>Route generation.</strong> When you generate a route, the start point (your current location or a point you choose), any end point, and points around it that FreshRun picks to shape the loop are sent to FreshRun's routing server to calculate the route. If you start from your current location, this is your precise location at that moment.</li>
-    <li><strong>Live Run.</strong> During a run, FreshRun processes your precise location and heading on your device to give turn-by-turn guidance and spoken splits. Your live position is not sent to FreshRun's servers.</li>
+    <li><strong>Live Run.</strong> During a run, FreshRun processes your precise location and heading on your device to give turn-by-turn guidance and spoken splits.</li>
+    <li><strong>Rerouting.</strong> If <em>Reroute When Off Route</em> is on (it is by default, and you can turn it off in Settings) and you leave your route, FreshRun sends your position at that moment, the direction you're heading, and your finish point to FreshRun's routing server, to plan a way back that keeps your planned distance. Apart from this, your live position is not sent to FreshRun's servers.</li>
     <li><strong>Background location.</strong> Location is used in the background only during an active run, so that navigation continues when your screen is locked.</li>
   </ul>
   <p>FreshRun does not keep a GPS track of your runs. A saved activity records its name, date, duration, the distance you ran, and which saved route it was run on, if any. FreshRun does not use your location for advertising or profiling.</p>
@@ -233,6 +234,7 @@
   <h2>6. Your Choices</h2>
   <ul>
     <li>Change or revoke location permission at any time in iOS Settings. Features that need your location, such as live navigation, won't work without it.</li>
+    <li>Turn <em>Reroute When Off Route</em> off in Settings if you'd rather your position is never sent during a run.</li>
     <li>Use FreshRun as a guest, or sign in with iCloud. You can switch at any time.</li>
     <li>Turn iCloud sync on or off in the app, or sign out of iCloud without deleting your data.</li>
     <li>Use <strong>Clear All Data</strong> to delete everything on your device and in your FreshRun iCloud data, apart from the note that you've already done the feedback survey.</li>
